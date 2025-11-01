@@ -1,0 +1,6 @@
+azure-ai-projects==1.0.0b3
+azure-identity==1.18.0
+python-dotenv==1.0.0
+openai==1.51.2
+requests==2.32.3
+
